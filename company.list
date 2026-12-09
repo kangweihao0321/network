@@ -24,3 +24,11 @@ DOMAIN,play.googleapis.com
 DOMAIN,www.googleapis.com
 DOMAIN,www.gstatic.com
 DOMAIN,accounts.google.com
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,googlezip.net
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,googletagmanager.com
