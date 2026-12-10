@@ -1,0 +1,8 @@
+# Gemini web
+DOMAIN,gemini.google.com
+DOMAIN,gemini.gstatic.com
+DOMAIN,www.gstatic.com
+
+# Antigravity CLI (signed in)
+DOMAIN,www.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
